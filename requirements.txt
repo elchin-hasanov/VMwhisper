@@ -1,0 +1,9 @@
+fastapi==0.115.6
+uvicorn[standard]==0.30.6
+sounddevice==0.4.6
+numpy==1.26.4
+
+# faster-whisper depends on PyAV. On macOS, installing a recent prebuilt PyAV wheel
+# avoids needing pkg-config/ffmpeg headers.
+av>=13.0.0
+faster-whisper>=1.1.0

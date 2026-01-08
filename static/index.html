@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Live Whisper Transcript</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="title">
+      <div class="h1">Live Whisper Transcript</div>
+      <div id="status" class="status">Connecting…</div>
+    </div>
+
+    <div class="controls">
+      <label class="toggle">
+        <input id="autoscroll" type="checkbox" checked />
+        <span>Auto-scroll</span>
+      </label>
+
+      <button id="copyAll" class="btn">Copy All</button>
+      <button id="download" class="btn">Download .txt</button>
+      <button id="clear" class="btn danger">Clear</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="transcript" class="transcript" aria-live="polite"></div>
+  </main>
+
+  <footer class="footer">
+    <span>Local server: http://127.0.0.1:8000</span>
+    <span class="sep">•</span>
+    <span>Backend: FastAPI + WebSocket</span>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
